@@ -1,0 +1,1709 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<HPXML xmlns='http://hpxmlonline.com/2025/12' schemaVersion='5.0'>
+  <XMLTransactionHeaderInformation>
+    <XMLType>HPXML</XMLType>
+    <XMLGeneratedBy>h2ktohpxml.py</XMLGeneratedBy>
+    <CreatedDateAndTime>2000-01-01T00:00:00-07:00</CreatedDateAndTime>
+    <Transaction>create</Transaction>
+  </XMLTransactionHeaderInformation>
+  <SoftwareInfo>
+    <extension>
+      <SimulationControl>
+        <Timestep>60</Timestep>
+        <BeginMonth dataSource='software'>1</BeginMonth>
+        <BeginDayOfMonth dataSource='software'>1</BeginDayOfMonth>
+        <EndMonth dataSource='software'>12</EndMonth>
+        <EndDayOfMonth dataSource='software'>31</EndDayOfMonth>
+        <CalendarYear dataSource='software'>2007</CalendarYear>
+        <AdvancedResearchFeatures>
+          <TemperatureCapacitanceMultiplier dataSource='software'>7.0</TemperatureCapacitanceMultiplier>
+          <LatentDegradationModel>
+            <Enabled dataSource='software'>false</Enabled>
+          </LatentDegradationModel>
+        </AdvancedResearchFeatures>
+      </SimulationControl>
+      <EmissionsScenarios>
+        <EmissionsScenario>
+          <Name>Total Emissions (CO2)</Name>
+          <EmissionsType>CO2e</EmissionsType>
+          <EmissionsFactor>
+            <FuelType>electricity</FuelType>
+            <Units>kg/MWh</Units>
+            <Value>30.0</Value>
+          </EmissionsFactor>
+          <EmissionsFactor>
+            <FuelType>natural gas</FuelType>
+            <Units>kg/MBtu</Units>
+            <Value>30.0</Value>
+          </EmissionsFactor>
+          <EmissionsFactor>
+            <FuelType>propane</FuelType>
+            <Units>kg/MBtu</Units>
+            <Value>30.0</Value>
+          </EmissionsFactor>
+          <EmissionsFactor>
+            <FuelType>fuel oil</FuelType>
+            <Units>kg/MBtu</Units>
+            <Value>30.0</Value>
+          </EmissionsFactor>
+          <EmissionsFactor>
+            <FuelType>wood</FuelType>
+            <Units>kg/MBtu</Units>
+            <Value>30.0</Value>
+          </EmissionsFactor>
+          <EmissionsFactor>
+            <FuelType>wood pellets</FuelType>
+            <Units>kg/MBtu</Units>
+            <Value>30.0</Value>
+          </EmissionsFactor>
+        </EmissionsScenario>
+      </EmissionsScenarios>
+      <UtilityBillScenarios>
+        <UtilityBillScenario>
+          <Name>Bills</Name>
+          <UtilityRate>
+            <FuelType>electricity</FuelType>
+            <FixedCharge>30.0</FixedCharge>
+            <MarginalRate>0.12</MarginalRate>
+          </UtilityRate>
+          <UtilityRate>
+            <FuelType>natural gas</FuelType>
+            <FixedCharge>30.0</FixedCharge>
+            <MarginalRate>0.12</MarginalRate>
+          </UtilityRate>
+          <UtilityRate>
+            <FuelType>propane</FuelType>
+            <FixedCharge>30.0</FixedCharge>
+            <MarginalRate>0.12</MarginalRate>
+          </UtilityRate>
+          <UtilityRate>
+            <FuelType>fuel oil</FuelType>
+            <FixedCharge>30.0</FixedCharge>
+            <MarginalRate>0.12</MarginalRate>
+          </UtilityRate>
+          <UtilityRate>
+            <FuelType>wood</FuelType>
+            <FixedCharge>30.0</FixedCharge>
+            <MarginalRate>0.12</MarginalRate>
+          </UtilityRate>
+          <UtilityRate>
+            <FuelType>wood pellets</FuelType>
+            <FixedCharge>30.0</FixedCharge>
+            <MarginalRate>0.12</MarginalRate>
+          </UtilityRate>
+          <PVCompensation>
+            <CompensationType>
+              <NetMetering dataSource='software'>
+                <AnnualExcessSellbackRateType dataSource='software'>User-Specified</AnnualExcessSellbackRateType>
+                <AnnualExcessSellbackRate dataSource='software'>0.03</AnnualExcessSellbackRate>
+              </NetMetering>
+            </CompensationType>
+            <MonthlyGridConnectionFee>
+              <Units>$</Units>
+              <Value dataSource='software'>0.0</Value>
+            </MonthlyGridConnectionFee>
+          </PVCompensation>
+        </UtilityBillScenario>
+      </UtilityBillScenarios>
+    </extension>
+  </SoftwareInfo>
+  <Building>
+    <BuildingID id='MyBuilding'/>
+    <Site>
+      <SiteID id='SiteID'/>
+      <Address>
+        <CityMunicipality dataSource='software'>Calgary Intl AP</CityMunicipality>
+        <StateCode dataSource='software'>AB</StateCode>
+      </Address>
+      <GeoLocation>
+        <Latitude dataSource='software'>51.11</Latitude>
+        <Longitude dataSource='software'>-114.02</Longitude>
+      </GeoLocation>
+      <Elevation dataSource='software'>3556.8</Elevation>
+      <TimeZone>
+        <UTCOffset dataSource='software'>-7.0</UTCOffset>
+        <DSTObserved dataSource='software'>true</DSTObserved>
+        <extension>
+          <DSTBeginMonth dataSource='software'>3</DSTBeginMonth>
+          <DSTBeginDayOfMonth dataSource='software'>12</DSTBeginDayOfMonth>
+          <DSTEndMonth dataSource='software'>11</DSTEndMonth>
+          <DSTEndDayOfMonth dataSource='software'>5</DSTEndDayOfMonth>
+        </extension>
+      </TimeZone>
+    </Site>
+    <ProjectStatus>
+      <EventType>proposed workscope</EventType>
+    </ProjectStatus>
+    <BuildingDetails>
+      <BuildingSummary>
+        <Site>
+          <SiteType>suburban</SiteType>
+          <Surroundings>stand-alone</Surroundings>
+          <VerticalSurroundings>no units above or below</VerticalSurroundings>
+          <ShieldingofHome>well-shielded</ShieldingofHome>
+          <AzimuthOfFrontOfHome>315</AzimuthOfFrontOfHome>
+          <FuelTypesAvailable>
+            <Fuel>electricity</Fuel>
+            <Fuel>natural gas</Fuel>
+            <Fuel>propane</Fuel>
+            <Fuel>fuel oil</Fuel>
+            <Fuel>wood</Fuel>
+            <Fuel>wood pellets</Fuel>
+          </FuelTypesAvailable>
+          <Soil>
+            <Conductivity>0.491</Conductivity>
+            <extension>
+              <Diffusivity dataSource='software'>0.0102128</Diffusivity>
+            </extension>
+          </Soil>
+        </Site>
+        <BuildingOccupancy>
+          <NumberofResidents>4.0</NumberofResidents>
+          <extension>
+            <WeekdayScheduleFractions dataSource='software'>0.035, 0.035, 0.035, 0.035, 0.035, 0.059, 0.082, 0.055, 0.027, 0.014, 0.014, 0.014, 0.014, 0.014, 0.019, 0.027, 0.041, 0.055, 0.068, 0.082, 0.082, 0.070, 0.053, 0.035</WeekdayScheduleFractions>
+            <WeekendScheduleFractions dataSource='software'>0.035, 0.035, 0.035, 0.035, 0.035, 0.059, 0.082, 0.055, 0.027, 0.014, 0.014, 0.014, 0.014, 0.014, 0.019, 0.027, 0.041, 0.055, 0.068, 0.082, 0.082, 0.070, 0.053, 0.035</WeekendScheduleFractions>
+            <MonthlyScheduleMultipliers dataSource='software'>1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0</MonthlyScheduleMultipliers>
+            <GeneralWaterUseUsageMultiplier dataSource='software'>1.0</GeneralWaterUseUsageMultiplier>
+            <GeneralWaterUseWeekdayScheduleFractions dataSource='software'>0.023, 0.021, 0.021, 0.025, 0.027, 0.038, 0.044, 0.039, 0.037, 0.037, 0.034, 0.035, 0.035, 0.035, 0.039, 0.043, 0.051, 0.064, 0.065, 0.072, 0.073, 0.063, 0.045, 0.034</GeneralWaterUseWeekdayScheduleFractions>
+            <GeneralWaterUseWeekendScheduleFractions dataSource='software'>0.023, 0.021, 0.021, 0.025, 0.027, 0.038, 0.044, 0.039, 0.037, 0.037, 0.034, 0.035, 0.035, 0.035, 0.039, 0.043, 0.051, 0.064, 0.065, 0.072, 0.073, 0.063, 0.045, 0.034</GeneralWaterUseWeekendScheduleFractions>
+            <GeneralWaterUseMonthlyScheduleMultipliers dataSource='software'>1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0</GeneralWaterUseMonthlyScheduleMultipliers>
+          </extension>
+        </BuildingOccupancy>
+        <BuildingConstruction>
+          <ResidentialFacilityType>apartment unit</ResidentialFacilityType>
+          <UnitHeightAboveGrade dataSource='software'>0.0</UnitHeightAboveGrade>
+          <NumberofUnits dataSource='software'>1</NumberofUnits>
+          <NumberofConditionedFloors>2.0</NumberofConditionedFloors>
+          <NumberofConditionedFloorsAboveGrade>2.0</NumberofConditionedFloorsAboveGrade>
+          <AverageCeilingHeight>8.0</AverageCeilingHeight>
+          <NumberofBedrooms>2</NumberofBedrooms>
+          <NumberofBathrooms>1</NumberofBathrooms>
+          <ConditionedFloorArea>1866.8600999999999</ConditionedFloorArea>
+          <ConditionedBuildingVolume>12805.7</ConditionedBuildingVolume>
+        </BuildingConstruction>
+        <extension>
+          <HVACSizingControl>
+            <AllowIncreasedFixedCapacities dataSource='software'>false</AllowIncreasedFixedCapacities>
+            <ManualJInputs>
+              <HeatingDesignTemperature dataSource='software'>-12.1</HeatingDesignTemperature>
+              <CoolingDesignTemperature dataSource='software'>80.24</CoolingDesignTemperature>
+              <DailyTemperatureRange dataSource='software'>medium</DailyTemperatureRange>
+              <HeatingSetpoint dataSource='software'>70.0</HeatingSetpoint>
+              <CoolingSetpoint dataSource='software'>75.0</CoolingSetpoint>
+              <HumiditySetpoint dataSource='software'>0.45</HumiditySetpoint>
+              <HumidityDifference dataSource='software'>-12.3</HumidityDifference>
+              <InternalLoadsSensible dataSource='software'>2400.0</InternalLoadsSensible>
+              <InternalLoadsLatent dataSource='software'>0.0</InternalLoadsLatent>
+              <NumberofOccupants dataSource='software'>4.0</NumberofOccupants>
+              <InfiltrationShieldingClass dataSource='software'>5</InfiltrationShieldingClass>
+              <InfiltrationMethod dataSource='software'>blower door</InfiltrationMethod>
+            </ManualJInputs>
+          </HVACSizingControl>
+          <NaturalVentilationAvailabilityDaysperWeek>0</NaturalVentilationAvailabilityDaysperWeek>
+          <ShadingControl>
+            <SummerBeginMonth dataSource='software'>6</SummerBeginMonth>
+            <SummerBeginDayOfMonth dataSource='software'>1</SummerBeginDayOfMonth>
+            <SummerEndMonth dataSource='software'>8</SummerEndMonth>
+            <SummerEndDayOfMonth dataSource='software'>31</SummerEndDayOfMonth>
+          </ShadingControl>
+        </extension>
+      </BuildingSummary>
+      <ClimateandRiskZones>
+        <WeatherStation>
+          <SystemIdentifier id='WeatherStation'/>
+          <Name>C:\Users\jpurdy\AppData\Local\OpenStudio-HPXML-v1.12.0\weather\CAN_AB_Calgary.Intl.AP.718770_CWEC2020</Name>
+          <extension>
+            <EPWFilePath>C:\Users\jpurdy\AppData\Local\OpenStudio-HPXML-v1.12.0\weather\CAN_AB_Calgary.Intl.AP.718770_CWEC2020.epw</EPWFilePath>
+          </extension>
+        </WeatherStation>
+      </ClimateandRiskZones>
+      <Enclosure>
+        <AirInfiltration>
+          <AirInfiltrationMeasurement>
+            <SystemIdentifier id='AirInfiltrationMeasurement1'/>
+            <TypeOfInfiltrationLeakage>unit exterior only</TypeOfInfiltrationLeakage>
+            <HousePressure>50.0</HousePressure>
+            <BuildingAirLeakage>
+              <UnitofMeasure>ACH</UnitofMeasure>
+              <AirLeakage>6.2055</AirLeakage>
+            </BuildingAirLeakage>
+            <InfiltrationVolume>12805.7</InfiltrationVolume>
+            <InfiltrationHeight dataSource='software'>16.5</InfiltrationHeight>
+          </AirInfiltrationMeasurement>
+          <extension>
+            <HasFlueOrChimneyInConditionedSpace>true</HasFlueOrChimneyInConditionedSpace>
+          </extension>
+        </AirInfiltration>
+        <Attics>
+          <Attic>
+            <SystemIdentifier id='Attic1'/>
+            <AtticType>
+              <CathedralCeiling/>
+            </AtticType>
+            <AttachedToRoof idref='Roof1'/>
+          </Attic>
+          <Attic>
+            <SystemIdentifier id='Attic2'/>
+            <AtticType>
+              <Attic>
+                <Vented>true</Vented>
+              </Attic>
+            </AtticType>
+            <VentilationRate>
+              <UnitofMeasure>ACHnatural</UnitofMeasure>
+              <Value>2.4</Value>
+            </VentilationRate>
+            <AttachedToRoof idref='Roof2'/>
+            <AttachedToWall idref='Wall8'/>
+            <AttachedToFloor idref='Floor3'/>
+          </Attic>
+          <Attic>
+            <SystemIdentifier id='Attic3'/>
+            <AtticType>
+              <CathedralCeiling/>
+            </AtticType>
+            <AttachedToRoof idref='Roof3'/>
+          </Attic>
+        </Attics>
+        <Roofs>
+          <Roof>
+            <SystemIdentifier id='Roof1'/>
+            <InteriorAdjacentTo>conditioned space</InteriorAdjacentTo>
+            <Area>472.6799</Area>
+            <RoofType>asphalt or fiberglass shingles</RoofType>
+            <RoofColor dataSource='software'>reflective</RoofColor>
+            <SolarAbsorptance>0.4</SolarAbsorptance>
+            <Emittance>0.9</Emittance>
+            <InteriorFinish>
+              <Type>gypsum board</Type>
+              <Thickness dataSource='software'>0.5</Thickness>
+            </InteriorFinish>
+            <Pitch>5.0</Pitch>
+            <RadiantBarrier>false</RadiantBarrier>
+            <Insulation>
+              <SystemIdentifier id='Roof1Insulation'/>
+              <AssemblyEffectiveRValue>22.59</AssemblyEffectiveRValue>
+            </Insulation>
+          </Roof>
+          <Roof>
+            <SystemIdentifier id='Roof2'/>
+            <InteriorAdjacentTo>attic - vented</InteriorAdjacentTo>
+            <Area>508.3548166666667</Area>
+            <RoofType>asphalt or fiberglass shingles</RoofType>
+            <RoofColor dataSource='software'>reflective</RoofColor>
+            <SolarAbsorptance>0.4</SolarAbsorptance>
+            <Emittance>0.9</Emittance>
+            <InteriorFinish>
+              <Type dataSource='software'>not present</Type>
+            </InteriorFinish>
+            <Pitch>5.0</Pitch>
+            <RadiantBarrier>false</RadiantBarrier>
+            <Insulation>
+              <SystemIdentifier id='Roof2Insulation'/>
+              <AssemblyEffectiveRValue>1.07</AssemblyEffectiveRValue>
+            </Insulation>
+          </Roof>
+          <Roof>
+            <SystemIdentifier id='Roof3'/>
+            <InteriorAdjacentTo>conditioned space</InteriorAdjacentTo>
+            <Area>116.8003</Area>
+            <RoofType>asphalt or fiberglass shingles</RoofType>
+            <RoofColor dataSource='software'>reflective</RoofColor>
+            <SolarAbsorptance>0.4</SolarAbsorptance>
+            <Emittance>0.9</Emittance>
+            <InteriorFinish>
+              <Type>gypsum board</Type>
+              <Thickness dataSource='software'>0.5</Thickness>
+            </InteriorFinish>
+            <Pitch>4.0</Pitch>
+            <RadiantBarrier>false</RadiantBarrier>
+            <Insulation>
+              <SystemIdentifier id='Roof3Insulation'/>
+              <AssemblyEffectiveRValue>22.92</AssemblyEffectiveRValue>
+            </Insulation>
+          </Roof>
+        </Roofs>
+        <RimJoists>
+          <RimJoist>
+            <SystemIdentifier id='RimJoist1'/>
+            <ExteriorAdjacentTo>outside</ExteriorAdjacentTo>
+            <InteriorAdjacentTo>conditioned space</InteriorAdjacentTo>
+            <Area>72.52</Area>
+            <Siding dataSource='software'>wood siding</Siding>
+            <Color dataSource='software'>medium</Color>
+            <SolarAbsorptance dataSource='software'>0.7</SolarAbsorptance>
+            <Emittance dataSource='software'>0.9</Emittance>
+            <Insulation>
+              <SystemIdentifier id='RimJoist1Insulation'/>
+              <AssemblyEffectiveRValue>14.61</AssemblyEffectiveRValue>
+            </Insulation>
+          </RimJoist>
+          <RimJoist>
+            <SystemIdentifier id='RimJoist2'/>
+            <ExteriorAdjacentTo>outside</ExteriorAdjacentTo>
+            <InteriorAdjacentTo>conditioned space</InteriorAdjacentTo>
+            <Area>17.25</Area>
+            <Siding dataSource='software'>wood siding</Siding>
+            <Color dataSource='software'>medium</Color>
+            <SolarAbsorptance dataSource='software'>0.7</SolarAbsorptance>
+            <Emittance dataSource='software'>0.9</Emittance>
+            <Insulation>
+              <SystemIdentifier id='RimJoist2Insulation'/>
+              <AssemblyEffectiveRValue>15.23</AssemblyEffectiveRValue>
+            </Insulation>
+          </RimJoist>
+          <RimJoist>
+            <SystemIdentifier id='RimJoist3'/>
+            <ExteriorAdjacentTo>outside</ExteriorAdjacentTo>
+            <InteriorAdjacentTo>conditioned space</InteriorAdjacentTo>
+            <Area>20.25</Area>
+            <Siding dataSource='software'>wood siding</Siding>
+            <Color dataSource='software'>medium</Color>
+            <SolarAbsorptance dataSource='software'>0.7</SolarAbsorptance>
+            <Emittance dataSource='software'>0.9</Emittance>
+            <Insulation>
+              <SystemIdentifier id='RimJoist3Insulation'/>
+              <AssemblyEffectiveRValue>14.03</AssemblyEffectiveRValue>
+            </Insulation>
+          </RimJoist>
+          <RimJoist>
+            <SystemIdentifier id='RimJoist4'/>
+            <ExteriorAdjacentTo>outside</ExteriorAdjacentTo>
+            <InteriorAdjacentTo>conditioned space</InteriorAdjacentTo>
+            <Area>8.25</Area>
+            <Siding dataSource='software'>wood siding</Siding>
+            <Color dataSource='software'>medium</Color>
+            <SolarAbsorptance dataSource='software'>0.7</SolarAbsorptance>
+            <Emittance dataSource='software'>0.9</Emittance>
+            <Insulation>
+              <SystemIdentifier id='RimJoist4Insulation'/>
+              <AssemblyEffectiveRValue>13.36</AssemblyEffectiveRValue>
+            </Insulation>
+          </RimJoist>
+        </RimJoists>
+        <Walls>
+          <Wall>
+            <SystemIdentifier id='Wall1'/>
+            <ExteriorAdjacentTo>outside</ExteriorAdjacentTo>
+            <InteriorAdjacentTo>conditioned space</InteriorAdjacentTo>
+            <WallType>
+              <WoodStud/>
+            </WallType>
+            <Area>205.85</Area>
+            <Siding>wood siding</Siding>
+            <Color dataSource='software'>light</Color>
+            <SolarAbsorptance>0.4</SolarAbsorptance>
+            <Emittance>0.9</Emittance>
+            <InteriorFinish>
+              <Type>gypsum board</Type>
+              <Thickness dataSource='software'>0.5</Thickness>
+            </InteriorFinish>
+            <Insulation>
+              <SystemIdentifier id='Wall1Insulation'/>
+              <AssemblyEffectiveRValue>10.78</AssemblyEffectiveRValue>
+            </Insulation>
+          </Wall>
+          <Wall>
+            <SystemIdentifier id='Wall2'/>
+            <ExteriorAdjacentTo>outside</ExteriorAdjacentTo>
+            <InteriorAdjacentTo>conditioned space</InteriorAdjacentTo>
+            <WallType>
+              <WoodStud/>
+            </WallType>
+            <Area>246.0</Area>
+            <Siding>wood siding</Siding>
+            <Color dataSource='software'>light</Color>
+            <SolarAbsorptance>0.4</SolarAbsorptance>
+            <Emittance>0.9</Emittance>
+            <InteriorFinish>
+              <Type>gypsum board</Type>
+              <Thickness dataSource='software'>0.5</Thickness>
+            </InteriorFinish>
+            <Insulation>
+              <SystemIdentifier id='Wall2Insulation'/>
+              <AssemblyEffectiveRValue>10.03</AssemblyEffectiveRValue>
+            </Insulation>
+          </Wall>
+          <Wall>
+            <SystemIdentifier id='Wall3'/>
+            <ExteriorAdjacentTo>outside</ExteriorAdjacentTo>
+            <InteriorAdjacentTo>conditioned space</InteriorAdjacentTo>
+            <WallType>
+              <WoodStud/>
+            </WallType>
+            <Area>43.93</Area>
+            <Siding>wood siding</Siding>
+            <Color dataSource='software'>light</Color>
+            <SolarAbsorptance>0.4</SolarAbsorptance>
+            <Emittance>0.9</Emittance>
+            <InteriorFinish>
+              <Type>gypsum board</Type>
+              <Thickness dataSource='software'>0.5</Thickness>
+            </InteriorFinish>
+            <Insulation>
+              <SystemIdentifier id='Wall3Insulation'/>
+              <AssemblyEffectiveRValue>8.62</AssemblyEffectiveRValue>
+            </Insulation>
+          </Wall>
+          <Wall>
+            <SystemIdentifier id='Wall4'/>
+            <ExteriorAdjacentTo>outside</ExteriorAdjacentTo>
+            <InteriorAdjacentTo>conditioned space</InteriorAdjacentTo>
+            <WallType>
+              <WoodStud/>
+            </WallType>
+            <Area>5.75</Area>
+            <Siding>wood siding</Siding>
+            <Color dataSource='software'>light</Color>
+            <SolarAbsorptance>0.4</SolarAbsorptance>
+            <Emittance>0.9</Emittance>
+            <InteriorFinish>
+              <Type>gypsum board</Type>
+              <Thickness dataSource='software'>0.5</Thickness>
+            </InteriorFinish>
+            <Insulation>
+              <SystemIdentifier id='Wall4Insulation'/>
+              <AssemblyEffectiveRValue>7.71</AssemblyEffectiveRValue>
+            </Insulation>
+          </Wall>
+          <Wall>
+            <SystemIdentifier id='Wall5'/>
+            <ExteriorAdjacentTo>outside</ExteriorAdjacentTo>
+            <InteriorAdjacentTo>conditioned space</InteriorAdjacentTo>
+            <WallType>
+              <WoodStud/>
+            </WallType>
+            <Area>232.2</Area>
+            <Siding>wood siding</Siding>
+            <Color dataSource='software'>light</Color>
+            <SolarAbsorptance>0.4</SolarAbsorptance>
+            <Emittance>0.9</Emittance>
+            <InteriorFinish>
+              <Type>gypsum board</Type>
+              <Thickness dataSource='software'>0.5</Thickness>
+            </InteriorFinish>
+            <Insulation>
+              <SystemIdentifier id='Wall5Insulation'/>
+              <AssemblyEffectiveRValue>9.21</AssemblyEffectiveRValue>
+            </Insulation>
+          </Wall>
+          <Wall>
+            <SystemIdentifier id='Wall6'/>
+            <ExteriorAdjacentTo>outside</ExteriorAdjacentTo>
+            <InteriorAdjacentTo>conditioned space</InteriorAdjacentTo>
+            <WallType>
+              <WoodStud/>
+            </WallType>
+            <Area>241.65</Area>
+            <Siding>wood siding</Siding>
+            <Color dataSource='software'>light</Color>
+            <SolarAbsorptance>0.4</SolarAbsorptance>
+            <Emittance>0.9</Emittance>
+            <InteriorFinish>
+              <Type>gypsum board</Type>
+              <Thickness dataSource='software'>0.5</Thickness>
+            </InteriorFinish>
+            <Insulation>
+              <SystemIdentifier id='Wall6Insulation'/>
+              <AssemblyEffectiveRValue>9.67</AssemblyEffectiveRValue>
+            </Insulation>
+          </Wall>
+          <Wall>
+            <SystemIdentifier id='Wall7'/>
+            <ExteriorAdjacentTo>outside</ExteriorAdjacentTo>
+            <InteriorAdjacentTo>conditioned space</InteriorAdjacentTo>
+            <WallType>
+              <WoodStud/>
+            </WallType>
+            <Area>903.86</Area>
+            <Siding>wood siding</Siding>
+            <Color dataSource='software'>light</Color>
+            <SolarAbsorptance>0.4</SolarAbsorptance>
+            <Emittance>0.9</Emittance>
+            <InteriorFinish>
+              <Type>gypsum board</Type>
+              <Thickness dataSource='software'>0.5</Thickness>
+            </InteriorFinish>
+            <Insulation>
+              <SystemIdentifier id='Wall7Insulation'/>
+              <AssemblyEffectiveRValue>9.65</AssemblyEffectiveRValue>
+            </Insulation>
+          </Wall>
+          <Wall>
+            <SystemIdentifier id='Wall8'/>
+            <ExteriorAdjacentTo>outside</ExteriorAdjacentTo>
+            <InteriorAdjacentTo>attic - vented</InteriorAdjacentTo>
+            <AtticWallType>gable</AtticWallType>
+            <WallType>
+              <WoodStud/>
+            </WallType>
+            <Area>120.64219022592593</Area>
+            <Siding>wood siding</Siding>
+            <Color dataSource='software'>light</Color>
+            <SolarAbsorptance>0.4</SolarAbsorptance>
+            <Emittance>0.9</Emittance>
+            <InteriorFinish>
+              <Type dataSource='software'>not present</Type>
+            </InteriorFinish>
+            <RadiantBarrier dataSource='software'>false</RadiantBarrier>
+            <Insulation>
+              <SystemIdentifier id='Wall8Insulation'/>
+              <AssemblyEffectiveRValue>1.1</AssemblyEffectiveRValue>
+            </Insulation>
+          </Wall>
+          <Wall>
+            <SystemIdentifier id='Wall9'/>
+            <ExteriorAdjacentTo>other housing unit</ExteriorAdjacentTo>
+            <InteriorAdjacentTo>conditioned space</InteriorAdjacentTo>
+            <WallType>
+              <WoodStud/>
+            </WallType>
+            <Area>1178.8521998975891</Area>
+            <Siding>wood siding</Siding>
+            <SolarAbsorptance>0.4</SolarAbsorptance>
+            <Emittance>0.9</Emittance>
+            <InteriorFinish>
+              <Type>gypsum board</Type>
+              <Thickness dataSource='software'>0.5</Thickness>
+            </InteriorFinish>
+            <Insulation>
+              <SystemIdentifier id='Wall9Insulation'/>
+              <AssemblyEffectiveRValue>9.65</AssemblyEffectiveRValue>
+            </Insulation>
+          </Wall>
+        </Walls>
+        <Floors>
+          <Floor>
+            <SystemIdentifier id='Floor1'/>
+            <ExteriorAdjacentTo>outside</ExteriorAdjacentTo>
+            <InteriorAdjacentTo>conditioned space</InteriorAdjacentTo>
+            <FloorOrCeiling>floor</FloorOrCeiling>
+            <FloorType>
+              <WoodFrame/>
+            </FloorType>
+            <Area>5.0</Area>
+            <InteriorFinish>
+              <Type>not present</Type>
+            </InteriorFinish>
+            <Insulation>
+              <SystemIdentifier id='Floor1Insulation'/>
+              <AssemblyEffectiveRValue>11.96</AssemblyEffectiveRValue>
+            </Insulation>
+          </Floor>
+          <Floor>
+            <SystemIdentifier id='Floor2'/>
+            <ExteriorAdjacentTo>outside</ExteriorAdjacentTo>
+            <InteriorAdjacentTo>conditioned space</InteriorAdjacentTo>
+            <FloorOrCeiling>floor</FloorOrCeiling>
+            <FloorType>
+              <WoodFrame/>
+            </FloorType>
+            <Area>10.0</Area>
+            <InteriorFinish>
+              <Type>not present</Type>
+            </InteriorFinish>
+            <Insulation>
+              <SystemIdentifier id='Floor2Insulation'/>
+              <AssemblyEffectiveRValue>11.95</AssemblyEffectiveRValue>
+            </Insulation>
+          </Floor>
+          <Floor>
+            <SystemIdentifier id='Floor3'/>
+            <ExteriorAdjacentTo>attic - vented</ExteriorAdjacentTo>
+            <InteriorAdjacentTo>conditioned space</InteriorAdjacentTo>
+            <FloorOrCeiling>ceiling</FloorOrCeiling>
+            <FloorType>
+              <WoodFrame/>
+            </FloorType>
+            <Area>469.2506</Area>
+            <InteriorFinish>
+              <Type>gypsum board</Type>
+              <Thickness dataSource='software'>0.5</Thickness>
+            </InteriorFinish>
+            <RadiantBarrier dataSource='software'>false</RadiantBarrier>
+            <Insulation>
+              <SystemIdentifier id='Floor3Insulation'/>
+              <AssemblyEffectiveRValue>23.4</AssemblyEffectiveRValue>
+            </Insulation>
+          </Floor>
+          <Floor>
+            <SystemIdentifier id='Floor4'/>
+            <ExteriorAdjacentTo>outside</ExteriorAdjacentTo>
+            <InteriorAdjacentTo>conditioned space</InteriorAdjacentTo>
+            <FloorOrCeiling>floor</FloorOrCeiling>
+            <FloorType>
+              <WoodFrame/>
+            </FloorType>
+            <Area>472.9996</Area>
+            <InteriorFinish>
+              <Type>not present</Type>
+            </InteriorFinish>
+            <Insulation>
+              <SystemIdentifier id='Floor4Insulation'/>
+              <AssemblyEffectiveRValue>0.57</AssemblyEffectiveRValue>
+            </Insulation>
+          </Floor>
+        </Floors>
+        <Slabs>
+          <Slab>
+            <SystemIdentifier id='Slab1'/>
+            <InteriorAdjacentTo>conditioned space</InteriorAdjacentTo>
+            <Area>409.5001</Area>
+            <Thickness>4.0</Thickness>
+            <ExposedPerimeter>60.0</ExposedPerimeter>
+            <DepthBelowGrade dataSource='software'>0.0</DepthBelowGrade>
+            <PerimeterInsulation>
+              <SystemIdentifier id='Slab1PerimeterInsulation'/>
+              <Layer>
+                <NominalRValue>0.0</NominalRValue>
+                <InsulationDepth>0.0</InsulationDepth>
+              </Layer>
+            </PerimeterInsulation>
+            <ExteriorHorizontalInsulation>
+              <SystemIdentifier id='Slab1ExteriorHorizontalInsulation'/>
+              <Layer>
+                <NominalRValue dataSource='software'>0.0</NominalRValue>
+                <InsulationWidth dataSource='software'>0.0</InsulationWidth>
+                <InsulationDepthBelowGrade dataSource='software'>0.0</InsulationDepthBelowGrade>
+              </Layer>
+            </ExteriorHorizontalInsulation>
+            <UnderSlabInsulation>
+              <SystemIdentifier id='Slab1UnderSlabInsulation'/>
+              <Layer>
+                <NominalRValue>0.0</NominalRValue>
+                <InsulationSpansEntireSlab>true</InsulationSpansEntireSlab>
+              </Layer>
+            </UnderSlabInsulation>
+            <extension>
+              <GapInsulationRValue dataSource='software'>0.0</GapInsulationRValue>
+              <CarpetFraction>0.0</CarpetFraction>
+              <CarpetRValue>0.0</CarpetRValue>
+            </extension>
+          </Slab>
+        </Slabs>
+        <Windows>
+          <Window>
+            <SystemIdentifier id='Window2'/>
+            <Area>26.34</Area>
+            <Azimuth>135</Azimuth>
+            <Orientation dataSource='software'>southeast</Orientation>
+            <UFactor>0.5128</UFactor>
+            <SHGC>0.63</SHGC>
+            <ExteriorShading>
+              <SystemIdentifier id='Window2ExteriorShading'/>
+              <Type dataSource='software'>not present</Type>
+              <SummerShadingCoefficient dataSource='software'>1.0</SummerShadingCoefficient>
+              <WinterShadingCoefficient dataSource='software'>1.0</WinterShadingCoefficient>
+            </ExteriorShading>
+            <InteriorShading>
+              <SystemIdentifier id='Window2InteriorShading'/>
+              <Type dataSource='software'>light curtains</Type>
+              <SummerFractionCovered dataSource='software'>0.5</SummerFractionCovered>
+              <WinterFractionCovered dataSource='software'>0.5</WinterFractionCovered>
+              <SummerShadingCoefficient>1.0</SummerShadingCoefficient>
+              <WinterShadingCoefficient>1.0</WinterShadingCoefficient>
+            </InteriorShading>
+            <Overhangs>
+              <Depth>3.0</Depth>
+              <DistanceToTopOfWindow>10.0</DistanceToTopOfWindow>
+              <DistanceToBottomOfWindow>14.58</DistanceToBottomOfWindow>
+            </Overhangs>
+            <FractionOperable>0.0</FractionOperable>
+            <AttachedToWall idref='Wall5'/>
+          </Window>
+          <Window>
+            <SystemIdentifier id='Window3'/>
+            <Area>16.81</Area>
+            <Azimuth>135</Azimuth>
+            <Orientation dataSource='software'>southeast</Orientation>
+            <UFactor>0.514</UFactor>
+            <SHGC>0.67</SHGC>
+            <ExteriorShading>
+              <SystemIdentifier id='Window3ExteriorShading'/>
+              <Type dataSource='software'>not present</Type>
+              <SummerShadingCoefficient dataSource='software'>1.0</SummerShadingCoefficient>
+              <WinterShadingCoefficient dataSource='software'>1.0</WinterShadingCoefficient>
+            </ExteriorShading>
+            <InteriorShading>
+              <SystemIdentifier id='Window3InteriorShading'/>
+              <Type dataSource='software'>light curtains</Type>
+              <SummerFractionCovered dataSource='software'>0.5</SummerFractionCovered>
+              <WinterFractionCovered dataSource='software'>0.5</WinterFractionCovered>
+              <SummerShadingCoefficient>1.0</SummerShadingCoefficient>
+              <WinterShadingCoefficient>1.0</WinterShadingCoefficient>
+            </InteriorShading>
+            <Overhangs>
+              <Depth>3.0</Depth>
+              <DistanceToTopOfWindow>10.0</DistanceToTopOfWindow>
+              <DistanceToBottomOfWindow>14.58</DistanceToBottomOfWindow>
+            </Overhangs>
+            <FractionOperable>0.0</FractionOperable>
+            <AttachedToWall idref='Wall5'/>
+          </Window>
+          <Window>
+            <SystemIdentifier id='Window4'/>
+            <Area>3.94</Area>
+            <Azimuth>135</Azimuth>
+            <Orientation dataSource='software'>southeast</Orientation>
+            <UFactor>0.5316</UFactor>
+            <SHGC>0.46</SHGC>
+            <ExteriorShading>
+              <SystemIdentifier id='Window4ExteriorShading'/>
+              <Type dataSource='software'>not present</Type>
+              <SummerShadingCoefficient dataSource='software'>1.0</SummerShadingCoefficient>
+              <WinterShadingCoefficient dataSource='software'>1.0</WinterShadingCoefficient>
+            </ExteriorShading>
+            <InteriorShading>
+              <SystemIdentifier id='Window4InteriorShading'/>
+              <Type dataSource='software'>light curtains</Type>
+              <SummerFractionCovered dataSource='software'>0.5</SummerFractionCovered>
+              <WinterFractionCovered dataSource='software'>0.5</WinterFractionCovered>
+              <SummerShadingCoefficient>1.0</SummerShadingCoefficient>
+              <WinterShadingCoefficient>1.0</WinterShadingCoefficient>
+            </InteriorShading>
+            <Overhangs>
+              <Depth>3.0</Depth>
+              <DistanceToTopOfWindow>10.0</DistanceToTopOfWindow>
+              <DistanceToBottomOfWindow>12.25</DistanceToBottomOfWindow>
+            </Overhangs>
+            <FractionOperable>0.0</FractionOperable>
+            <AttachedToWall idref='Wall5'/>
+          </Window>
+          <Window>
+            <SystemIdentifier id='Window5'/>
+            <Area>16.81</Area>
+            <Azimuth>135</Azimuth>
+            <Orientation dataSource='software'>southeast</Orientation>
+            <UFactor>0.5166</UFactor>
+            <SHGC>0.6</SHGC>
+            <ExteriorShading>
+              <SystemIdentifier id='Window5ExteriorShading'/>
+              <Type dataSource='software'>not present</Type>
+              <SummerShadingCoefficient dataSource='software'>1.0</SummerShadingCoefficient>
+              <WinterShadingCoefficient dataSource='software'>1.0</WinterShadingCoefficient>
+            </ExteriorShading>
+            <InteriorShading>
+              <SystemIdentifier id='Window5InteriorShading'/>
+              <Type dataSource='software'>light curtains</Type>
+              <SummerFractionCovered dataSource='software'>0.5</SummerFractionCovered>
+              <WinterFractionCovered dataSource='software'>0.5</WinterFractionCovered>
+              <SummerShadingCoefficient>1.0</SummerShadingCoefficient>
+              <WinterShadingCoefficient>1.0</WinterShadingCoefficient>
+            </InteriorShading>
+            <Overhangs>
+              <Depth>4.0</Depth>
+              <DistanceToTopOfWindow>1.0</DistanceToTopOfWindow>
+              <DistanceToBottomOfWindow>5.58</DistanceToBottomOfWindow>
+            </Overhangs>
+            <FractionOperable>0.0</FractionOperable>
+            <AttachedToWall idref='Wall5'/>
+          </Window>
+          <Window>
+            <SystemIdentifier id='Window9'/>
+            <Area>26.07</Area>
+            <Azimuth>315</Azimuth>
+            <Orientation dataSource='software'>northwest</Orientation>
+            <UFactor>0.3654</UFactor>
+            <SHGC>0.58</SHGC>
+            <ExteriorShading>
+              <SystemIdentifier id='Window9ExteriorShading'/>
+              <Type dataSource='software'>not present</Type>
+              <SummerShadingCoefficient dataSource='software'>1.0</SummerShadingCoefficient>
+              <WinterShadingCoefficient dataSource='software'>1.0</WinterShadingCoefficient>
+            </ExteriorShading>
+            <InteriorShading>
+              <SystemIdentifier id='Window9InteriorShading'/>
+              <Type dataSource='software'>light curtains</Type>
+              <SummerFractionCovered dataSource='software'>0.5</SummerFractionCovered>
+              <WinterFractionCovered dataSource='software'>0.5</WinterFractionCovered>
+              <SummerShadingCoefficient>1.0</SummerShadingCoefficient>
+              <WinterShadingCoefficient>1.0</WinterShadingCoefficient>
+            </InteriorShading>
+            <Overhangs>
+              <Depth>1.0</Depth>
+              <DistanceToTopOfWindow>0.2</DistanceToTopOfWindow>
+              <DistanceToBottomOfWindow>3.5300000000000002</DistanceToBottomOfWindow>
+            </Overhangs>
+            <FractionOperable>0.0</FractionOperable>
+            <AttachedToWall idref='Wall7'/>
+          </Window>
+          <Window>
+            <SystemIdentifier id='Window10'/>
+            <Area>12.18</Area>
+            <Azimuth>225</Azimuth>
+            <Orientation dataSource='software'>southwest</Orientation>
+            <UFactor>0.52</UFactor>
+            <SHGC>0.58</SHGC>
+            <ExteriorShading>
+              <SystemIdentifier id='Window10ExteriorShading'/>
+              <Type dataSource='software'>not present</Type>
+              <SummerShadingCoefficient dataSource='software'>1.0</SummerShadingCoefficient>
+              <WinterShadingCoefficient dataSource='software'>1.0</WinterShadingCoefficient>
+            </ExteriorShading>
+            <InteriorShading>
+              <SystemIdentifier id='Window10InteriorShading'/>
+              <Type dataSource='software'>light curtains</Type>
+              <SummerFractionCovered dataSource='software'>0.5</SummerFractionCovered>
+              <WinterFractionCovered dataSource='software'>0.5</WinterFractionCovered>
+              <SummerShadingCoefficient>1.0</SummerShadingCoefficient>
+              <WinterShadingCoefficient>1.0</WinterShadingCoefficient>
+            </InteriorShading>
+            <Overhangs>
+              <Depth>2.0</Depth>
+              <DistanceToTopOfWindow>0.2</DistanceToTopOfWindow>
+              <DistanceToBottomOfWindow>4.37</DistanceToBottomOfWindow>
+            </Overhangs>
+            <FractionOperable>0.0</FractionOperable>
+            <AttachedToWall idref='Wall7'/>
+          </Window>
+          <Window>
+            <SystemIdentifier id='Window11'/>
+            <Area>59.67</Area>
+            <Azimuth>315</Azimuth>
+            <Orientation dataSource='software'>northwest</Orientation>
+            <UFactor>0.5061</UFactor>
+            <SHGC>0.71</SHGC>
+            <ExteriorShading>
+              <SystemIdentifier id='Window11ExteriorShading'/>
+              <Type dataSource='software'>not present</Type>
+              <SummerShadingCoefficient dataSource='software'>1.0</SummerShadingCoefficient>
+              <WinterShadingCoefficient dataSource='software'>1.0</WinterShadingCoefficient>
+            </ExteriorShading>
+            <InteriorShading>
+              <SystemIdentifier id='Window11InteriorShading'/>
+              <Type dataSource='software'>light curtains</Type>
+              <SummerFractionCovered dataSource='software'>0.5</SummerFractionCovered>
+              <WinterFractionCovered dataSource='software'>0.5</WinterFractionCovered>
+              <SummerShadingCoefficient>1.0</SummerShadingCoefficient>
+              <WinterShadingCoefficient>1.0</WinterShadingCoefficient>
+            </InteriorShading>
+            <Overhangs>
+              <Depth>1.0</Depth>
+              <DistanceToTopOfWindow>0.2</DistanceToTopOfWindow>
+              <DistanceToBottomOfWindow>6.12</DistanceToBottomOfWindow>
+            </Overhangs>
+            <FractionOperable>0.0</FractionOperable>
+            <AttachedToWall idref='Wall7'/>
+          </Window>
+          <Window>
+            <SystemIdentifier id='Window12'/>
+            <Area>34.15</Area>
+            <Azimuth>135</Azimuth>
+            <Orientation dataSource='software'>southeast</Orientation>
+            <UFactor>0.7831</UFactor>
+            <SHGC>0.68</SHGC>
+            <ExteriorShading>
+              <SystemIdentifier id='Window12ExteriorShading'/>
+              <Type dataSource='software'>not present</Type>
+              <SummerShadingCoefficient dataSource='software'>1.0</SummerShadingCoefficient>
+              <WinterShadingCoefficient dataSource='software'>1.0</WinterShadingCoefficient>
+            </ExteriorShading>
+            <InteriorShading>
+              <SystemIdentifier id='Window12InteriorShading'/>
+              <Type dataSource='software'>light curtains</Type>
+              <SummerFractionCovered dataSource='software'>0.5</SummerFractionCovered>
+              <WinterFractionCovered dataSource='software'>0.5</WinterFractionCovered>
+              <SummerShadingCoefficient>1.0</SummerShadingCoefficient>
+              <WinterShadingCoefficient>1.0</WinterShadingCoefficient>
+            </InteriorShading>
+            <Overhangs>
+              <Depth>3.0</Depth>
+              <DistanceToTopOfWindow>0.2</DistanceToTopOfWindow>
+              <DistanceToBottomOfWindow>7.03</DistanceToBottomOfWindow>
+            </Overhangs>
+            <FractionOperable>0.0</FractionOperable>
+            <AttachedToWall idref='Wall7'/>
+          </Window>
+          <Window>
+            <SystemIdentifier id='Window13'/>
+            <Area>34.15</Area>
+            <Azimuth>135</Azimuth>
+            <Orientation dataSource='software'>southeast</Orientation>
+            <UFactor>0.5111</UFactor>
+            <SHGC>0.65</SHGC>
+            <ExteriorShading>
+              <SystemIdentifier id='Window13ExteriorShading'/>
+              <Type dataSource='software'>not present</Type>
+              <SummerShadingCoefficient dataSource='software'>1.0</SummerShadingCoefficient>
+              <WinterShadingCoefficient dataSource='software'>1.0</WinterShadingCoefficient>
+            </ExteriorShading>
+            <InteriorShading>
+              <SystemIdentifier id='Window13InteriorShading'/>
+              <Type dataSource='software'>light curtains</Type>
+              <SummerFractionCovered dataSource='software'>0.5</SummerFractionCovered>
+              <WinterFractionCovered dataSource='software'>0.5</WinterFractionCovered>
+              <SummerShadingCoefficient>1.0</SummerShadingCoefficient>
+              <WinterShadingCoefficient>1.0</WinterShadingCoefficient>
+            </InteriorShading>
+            <Overhangs>
+              <Depth>3.0</Depth>
+              <DistanceToTopOfWindow>0.2</DistanceToTopOfWindow>
+              <DistanceToBottomOfWindow>7.03</DistanceToBottomOfWindow>
+            </Overhangs>
+            <FractionOperable>0.0</FractionOperable>
+            <AttachedToWall idref='Wall7'/>
+          </Window>
+          <Window>
+            <SystemIdentifier id='Window14'/>
+            <Area>22.33</Area>
+            <Azimuth>135</Azimuth>
+            <Orientation dataSource='software'>southeast</Orientation>
+            <UFactor>0.5145</UFactor>
+            <SHGC>0.62</SHGC>
+            <ExteriorShading>
+              <SystemIdentifier id='Window14ExteriorShading'/>
+              <Type dataSource='software'>not present</Type>
+              <SummerShadingCoefficient dataSource='software'>1.0</SummerShadingCoefficient>
+              <WinterShadingCoefficient dataSource='software'>1.0</WinterShadingCoefficient>
+            </ExteriorShading>
+            <InteriorShading>
+              <SystemIdentifier id='Window14InteriorShading'/>
+              <Type dataSource='software'>light curtains</Type>
+              <SummerFractionCovered dataSource='software'>0.5</SummerFractionCovered>
+              <WinterFractionCovered dataSource='software'>0.5</WinterFractionCovered>
+              <SummerShadingCoefficient>1.0</SummerShadingCoefficient>
+              <WinterShadingCoefficient>1.0</WinterShadingCoefficient>
+            </InteriorShading>
+            <Overhangs>
+              <Depth>3.0</Depth>
+              <DistanceToTopOfWindow>0.2</DistanceToTopOfWindow>
+              <DistanceToBottomOfWindow>4.03</DistanceToBottomOfWindow>
+            </Overhangs>
+            <FractionOperable>0.0</FractionOperable>
+            <AttachedToWall idref='Wall7'/>
+          </Window>
+          <Window>
+            <SystemIdentifier id='Window15'/>
+            <Area>22.33</Area>
+            <Azimuth>135</Azimuth>
+            <Orientation dataSource='software'>southeast</Orientation>
+            <UFactor>0.5145</UFactor>
+            <SHGC>0.62</SHGC>
+            <ExteriorShading>
+              <SystemIdentifier id='Window15ExteriorShading'/>
+              <Type dataSource='software'>not present</Type>
+              <SummerShadingCoefficient dataSource='software'>1.0</SummerShadingCoefficient>
+              <WinterShadingCoefficient dataSource='software'>1.0</WinterShadingCoefficient>
+            </ExteriorShading>
+            <InteriorShading>
+              <SystemIdentifier id='Window15InteriorShading'/>
+              <Type dataSource='software'>light curtains</Type>
+              <SummerFractionCovered dataSource='software'>0.5</SummerFractionCovered>
+              <WinterFractionCovered dataSource='software'>0.5</WinterFractionCovered>
+              <SummerShadingCoefficient>1.0</SummerShadingCoefficient>
+              <WinterShadingCoefficient>1.0</WinterShadingCoefficient>
+            </InteriorShading>
+            <Overhangs>
+              <Depth>3.0</Depth>
+              <DistanceToTopOfWindow>0.2</DistanceToTopOfWindow>
+              <DistanceToBottomOfWindow>4.03</DistanceToBottomOfWindow>
+            </Overhangs>
+            <FractionOperable>0.0</FractionOperable>
+            <AttachedToWall idref='Wall7'/>
+          </Window>
+          <Window>
+            <SystemIdentifier id='Window16'/>
+            <Area>22.33</Area>
+            <Azimuth>135</Azimuth>
+            <Orientation dataSource='software'>southeast</Orientation>
+            <UFactor>0.5145</UFactor>
+            <SHGC>0.62</SHGC>
+            <ExteriorShading>
+              <SystemIdentifier id='Window16ExteriorShading'/>
+              <Type dataSource='software'>not present</Type>
+              <SummerShadingCoefficient dataSource='software'>1.0</SummerShadingCoefficient>
+              <WinterShadingCoefficient dataSource='software'>1.0</WinterShadingCoefficient>
+            </ExteriorShading>
+            <InteriorShading>
+              <SystemIdentifier id='Window16InteriorShading'/>
+              <Type dataSource='software'>light curtains</Type>
+              <SummerFractionCovered dataSource='software'>0.5</SummerFractionCovered>
+              <WinterFractionCovered dataSource='software'>0.5</WinterFractionCovered>
+              <SummerShadingCoefficient>1.0</SummerShadingCoefficient>
+              <WinterShadingCoefficient>1.0</WinterShadingCoefficient>
+            </InteriorShading>
+            <Overhangs>
+              <Depth>3.0</Depth>
+              <DistanceToTopOfWindow>0.2</DistanceToTopOfWindow>
+              <DistanceToBottomOfWindow>4.03</DistanceToBottomOfWindow>
+            </Overhangs>
+            <FractionOperable>0.0</FractionOperable>
+            <AttachedToWall idref='Wall7'/>
+          </Window>
+          <Window>
+            <SystemIdentifier id='Window17'/>
+            <Area>19.46</Area>
+            <Azimuth>135</Azimuth>
+            <Orientation dataSource='software'>southeast</Orientation>
+            <UFactor>0.5154</UFactor>
+            <SHGC>0.61</SHGC>
+            <ExteriorShading>
+              <SystemIdentifier id='Window17ExteriorShading'/>
+              <Type dataSource='software'>not present</Type>
+              <SummerShadingCoefficient dataSource='software'>1.0</SummerShadingCoefficient>
+              <WinterShadingCoefficient dataSource='software'>1.0</WinterShadingCoefficient>
+            </ExteriorShading>
+            <InteriorShading>
+              <SystemIdentifier id='Window17InteriorShading'/>
+              <Type dataSource='software'>light curtains</Type>
+              <SummerFractionCovered dataSource='software'>0.5</SummerFractionCovered>
+              <WinterFractionCovered dataSource='software'>0.5</WinterFractionCovered>
+              <SummerShadingCoefficient>1.0</SummerShadingCoefficient>
+              <WinterShadingCoefficient>1.0</WinterShadingCoefficient>
+            </InteriorShading>
+            <Overhangs>
+              <Depth>3.0</Depth>
+              <DistanceToTopOfWindow>0.2</DistanceToTopOfWindow>
+              <DistanceToBottomOfWindow>4.03</DistanceToBottomOfWindow>
+            </Overhangs>
+            <FractionOperable>0.0</FractionOperable>
+            <AttachedToWall idref='Wall7'/>
+          </Window>
+          <Window>
+            <SystemIdentifier id='Window18'/>
+            <Area>12.18</Area>
+            <Azimuth>225</Azimuth>
+            <Orientation dataSource='software'>southwest</Orientation>
+            <UFactor>0.52</UFactor>
+            <SHGC>0.58</SHGC>
+            <ExteriorShading>
+              <SystemIdentifier id='Window18ExteriorShading'/>
+              <Type dataSource='software'>not present</Type>
+              <SummerShadingCoefficient dataSource='software'>1.0</SummerShadingCoefficient>
+              <WinterShadingCoefficient dataSource='software'>1.0</WinterShadingCoefficient>
+            </ExteriorShading>
+            <InteriorShading>
+              <SystemIdentifier id='Window18InteriorShading'/>
+              <Type dataSource='software'>light curtains</Type>
+              <SummerFractionCovered dataSource='software'>0.5</SummerFractionCovered>
+              <WinterFractionCovered dataSource='software'>0.5</WinterFractionCovered>
+              <SummerShadingCoefficient>1.0</SummerShadingCoefficient>
+              <WinterShadingCoefficient>1.0</WinterShadingCoefficient>
+            </InteriorShading>
+            <Overhangs>
+              <Depth>2.0</Depth>
+              <DistanceToTopOfWindow>0.2</DistanceToTopOfWindow>
+              <DistanceToBottomOfWindow>4.37</DistanceToBottomOfWindow>
+            </Overhangs>
+            <FractionOperable>0.0</FractionOperable>
+            <AttachedToWall idref='Wall7'/>
+          </Window>
+          <Window>
+            <SystemIdentifier id='Window1'/>
+            <Area>9.75</Area>
+            <Azimuth>135</Azimuth>
+            <Orientation dataSource='software'>southeast</Orientation>
+            <UFactor>0.5297</UFactor>
+            <SHGC>0.62</SHGC>
+            <ExteriorShading>
+              <SystemIdentifier id='Window1ExteriorShading'/>
+              <Type dataSource='software'>not present</Type>
+              <SummerShadingCoefficient dataSource='software'>1.0</SummerShadingCoefficient>
+              <WinterShadingCoefficient dataSource='software'>1.0</WinterShadingCoefficient>
+            </ExteriorShading>
+            <InteriorShading>
+              <SystemIdentifier id='Window1InteriorShading'/>
+              <Type dataSource='software'>light curtains</Type>
+              <SummerFractionCovered dataSource='software'>0.5</SummerFractionCovered>
+              <WinterFractionCovered dataSource='software'>0.5</WinterFractionCovered>
+              <SummerShadingCoefficient>1.0</SummerShadingCoefficient>
+              <WinterShadingCoefficient>1.0</WinterShadingCoefficient>
+            </InteriorShading>
+            <Overhangs>
+              <Depth>3.0</Depth>
+              <DistanceToTopOfWindow>12.0</DistanceToTopOfWindow>
+              <DistanceToBottomOfWindow>17.33</DistanceToBottomOfWindow>
+            </Overhangs>
+            <FractionOperable>0.0</FractionOperable>
+            <AttachedToWall idref='Wall5'/>
+          </Window>
+          <Window>
+            <SystemIdentifier id='Window6'/>
+            <Area>8.0</Area>
+            <Azimuth>315</Azimuth>
+            <Orientation dataSource='software'>northwest</Orientation>
+            <UFactor>0.5295</UFactor>
+            <SHGC>0.62</SHGC>
+            <ExteriorShading>
+              <SystemIdentifier id='Window6ExteriorShading'/>
+              <Type dataSource='software'>not present</Type>
+              <SummerShadingCoefficient dataSource='software'>1.0</SummerShadingCoefficient>
+              <WinterShadingCoefficient dataSource='software'>1.0</WinterShadingCoefficient>
+            </ExteriorShading>
+            <InteriorShading>
+              <SystemIdentifier id='Window6InteriorShading'/>
+              <Type dataSource='software'>light curtains</Type>
+              <SummerFractionCovered dataSource='software'>0.5</SummerFractionCovered>
+              <WinterFractionCovered dataSource='software'>0.5</WinterFractionCovered>
+              <SummerShadingCoefficient>1.0</SummerShadingCoefficient>
+              <WinterShadingCoefficient>1.0</WinterShadingCoefficient>
+            </InteriorShading>
+            <Overhangs>
+              <Depth>2.0</Depth>
+              <DistanceToTopOfWindow>1.0</DistanceToTopOfWindow>
+              <DistanceToBottomOfWindow>5.0</DistanceToBottomOfWindow>
+            </Overhangs>
+            <FractionOperable>0.0</FractionOperable>
+            <AttachedToWall idref='Wall7'/>
+          </Window>
+          <Window>
+            <SystemIdentifier id='Window7'/>
+            <Area>9.75</Area>
+            <Azimuth>225</Azimuth>
+            <Orientation dataSource='software'>southwest</Orientation>
+            <UFactor>0.4768</UFactor>
+            <SHGC>0.11</SHGC>
+            <ExteriorShading>
+              <SystemIdentifier id='Window7ExteriorShading'/>
+              <Type dataSource='software'>not present</Type>
+              <SummerShadingCoefficient dataSource='software'>1.0</SummerShadingCoefficient>
+              <WinterShadingCoefficient dataSource='software'>1.0</WinterShadingCoefficient>
+            </ExteriorShading>
+            <InteriorShading>
+              <SystemIdentifier id='Window7InteriorShading'/>
+              <Type dataSource='software'>light curtains</Type>
+              <SummerFractionCovered dataSource='software'>0.5</SummerFractionCovered>
+              <WinterFractionCovered dataSource='software'>0.5</WinterFractionCovered>
+              <SummerShadingCoefficient>1.0</SummerShadingCoefficient>
+              <WinterShadingCoefficient>1.0</WinterShadingCoefficient>
+            </InteriorShading>
+            <FractionOperable>0.0</FractionOperable>
+            <AttachedToWall idref='Wall7'/>
+          </Window>
+          <Window>
+            <SystemIdentifier id='Window8'/>
+            <Area>1.37</Area>
+            <Azimuth>315</Azimuth>
+            <Orientation dataSource='software'>northwest</Orientation>
+            <UFactor>0.563</UFactor>
+            <SHGC>0.43</SHGC>
+            <ExteriorShading>
+              <SystemIdentifier id='Window8ExteriorShading'/>
+              <Type dataSource='software'>not present</Type>
+              <SummerShadingCoefficient dataSource='software'>1.0</SummerShadingCoefficient>
+              <WinterShadingCoefficient dataSource='software'>1.0</WinterShadingCoefficient>
+            </ExteriorShading>
+            <InteriorShading>
+              <SystemIdentifier id='Window8InteriorShading'/>
+              <Type dataSource='software'>light curtains</Type>
+              <SummerFractionCovered dataSource='software'>0.5</SummerFractionCovered>
+              <WinterFractionCovered dataSource='software'>0.5</WinterFractionCovered>
+              <SummerShadingCoefficient>1.0</SummerShadingCoefficient>
+              <WinterShadingCoefficient>1.0</WinterShadingCoefficient>
+            </InteriorShading>
+            <Overhangs>
+              <Depth>2.0</Depth>
+              <DistanceToTopOfWindow>1.0</DistanceToTopOfWindow>
+              <DistanceToBottomOfWindow>1.75</DistanceToBottomOfWindow>
+            </Overhangs>
+            <FractionOperable>0.0</FractionOperable>
+            <AttachedToWall idref='Wall7'/>
+          </Window>
+        </Windows>
+        <Doors>
+          <Door>
+            <SystemIdentifier id='Door1'/>
+            <AttachedToWall idref='Wall5'/>
+            <Area>8.27</Area>
+            <Azimuth dataSource='software'>45</Azimuth>
+            <RValue>5.5647</RValue>
+          </Door>
+          <Door>
+            <SystemIdentifier id='Door2'/>
+            <AttachedToWall idref='Wall7'/>
+            <Area>10.02</Area>
+            <Azimuth dataSource='software'>45</Azimuth>
+            <RValue>5.5647</RValue>
+          </Door>
+          <Door>
+            <SystemIdentifier id='Door3'/>
+            <AttachedToWall idref='Wall7'/>
+            <Area>8.27</Area>
+            <Azimuth dataSource='software'>45</Azimuth>
+            <RValue>5.5647</RValue>
+          </Door>
+          <Door>
+            <SystemIdentifier id='Door4'/>
+            <AttachedToWall idref='Wall7'/>
+            <Area>16.65</Area>
+            <Azimuth dataSource='software'>45</Azimuth>
+            <RValue>5.5647</RValue>
+          </Door>
+        </Doors>
+        <extension>
+          <PartitionWallMass>
+            <AreaFraction dataSource='software'>1.0</AreaFraction>
+            <InteriorFinish>
+              <Type dataSource='software'>gypsum board</Type>
+              <Thickness dataSource='software'>0.5</Thickness>
+            </InteriorFinish>
+          </PartitionWallMass>
+          <FurnitureMass>
+            <AreaFraction dataSource='software'>0.4</AreaFraction>
+            <Type dataSource='software'>light-weight</Type>
+          </FurnitureMass>
+        </extension>
+      </Enclosure>
+      <Systems>
+        <HVAC>
+          <HVACPlant>
+            <PrimarySystems>
+              <PrimaryHeatingSystem idref='HeatingSystem1'/>
+            </PrimarySystems>
+            <HeatingSystem>
+              <SystemIdentifier id='HeatingSystem1'/>
+              <UnitLocation dataSource='software'>attic - vented</UnitLocation>
+              <DistributionSystem idref='HVACAirDistribution1'/>
+              <HeatingSystemType>
+                <Furnace>
+                  <PilotLight dataSource='software'>false</PilotLight>
+                </Furnace>
+              </HeatingSystemType>
+              <HeatingSystemFuel>natural gas</HeatingSystemFuel>
+              <HeatingCapacity>64799.95</HeatingCapacity>
+              <AnnualHeatingEfficiency>
+                <Units>AFUE</Units>
+                <Value>0.8</Value>
+              </AnnualHeatingEfficiency>
+              <FractionHeatLoadServed>1.0</FractionHeatLoadServed>
+              <extension>
+                <FanMotorType dataSource='software'>PSC</FanMotorType>
+                <FanPowerWattsPerCFM dataSource='software'>0.5</FanPowerWattsPerCFM>
+                <AirflowDefectRatio dataSource='software'>0.0</AirflowDefectRatio>
+                <HeatingDesignAirflowCFM dataSource='software'>1296.0</HeatingDesignAirflowCFM>
+                <HeatingAutosizingFactor dataSource='software'>1.0</HeatingAutosizingFactor>
+              </extension>
+            </HeatingSystem>
+            <HeatingSystem>
+              <SystemIdentifier id='SupplHeatingSystem1'/>
+              <UnitLocation dataSource='software'>conditioned space</UnitLocation>
+              <HeatingSystemType>
+                <Fireplace>
+                  <PilotLight dataSource='software'>false</PilotLight>
+                </Fireplace>
+              </HeatingSystemType>
+              <HeatingSystemFuel>wood</HeatingSystemFuel>
+              <HeatingCapacity dataSource='software'>0.0</HeatingCapacity>
+              <AnnualHeatingEfficiency>
+                <Units>Percent</Units>
+                <Value>0.3</Value>
+              </AnnualHeatingEfficiency>
+              <FractionHeatLoadServed>0.0</FractionHeatLoadServed>
+              <extension>
+                <FanPowerWatts dataSource='software'>0.0</FanPowerWatts>
+                <HeatingDesignAirflowCFM dataSource='software'>0.0</HeatingDesignAirflowCFM>
+                <HeatingAutosizingFactor dataSource='software'>1.0</HeatingAutosizingFactor>
+              </extension>
+            </HeatingSystem>
+            <extension>
+              <DesignLoads dataSource='software'>
+                <Heating>
+                  <Total>150333.0</Total>
+                  <Ducts>31637.0</Ducts>
+                  <Windows>15503.0</Windows>
+                  <Skylights>0.0</Skylights>
+                  <Doors>638.0</Doors>
+                  <Walls>13099.0</Walls>
+                  <Roofs>2136.0</Roofs>
+                  <Floors>68232.0</Floors>
+                  <Slabs>6034.0</Slabs>
+                  <Ceilings>1646.0</Ceilings>
+                  <Infiltration>11409.0</Infiltration>
+                  <Ventilation>0.0</Ventilation>
+                  <Piping>0.0</Piping>
+                </Heating>
+                <CoolingSensible>
+                  <Total>14846.0</Total>
+                  <Ducts>0.0</Ducts>
+                  <Windows>7725.0</Windows>
+                  <Skylights>0.0</Skylights>
+                  <Doors>126.0</Doors>
+                  <Walls>976.0</Walls>
+                  <Roofs>264.0</Roofs>
+                  <Floors>199.0</Floors>
+                  <Slabs>0.0</Slabs>
+                  <Ceilings>606.0</Ceilings>
+                  <Infiltration>185.0</Infiltration>
+                  <Ventilation>0.0</Ventilation>
+                  <InternalLoads>3320.0</InternalLoads>
+                  <BlowerHeat>0.0</BlowerHeat>
+                  <AEDExcursion>1445.0</AEDExcursion>
+                  <AEDCurve>12010, 13910, 14376, 8990, 8166, 7434, 10453, 10416, 10036, 11559, 8746, 3273</AEDCurve>
+                </CoolingSensible>
+                <CoolingLatent>
+                  <Total>532.0</Total>
+                  <Ducts>0.0</Ducts>
+                  <Infiltration>-268.0</Infiltration>
+                  <Ventilation>0.0</Ventilation>
+                  <InternalLoads>800.0</InternalLoads>
+                </CoolingLatent>
+              </DesignLoads>
+            </extension>
+          </HVACPlant>
+          <HVACControl>
+            <SystemIdentifier id='HVACControl1'/>
+            <SetpointTempHeatingSeason>68.0</SetpointTempHeatingSeason>
+            <SetbackTempHeatingSeason>68.0</SetbackTempHeatingSeason>
+            <TotalSetbackHoursperWeekHeating>0</TotalSetbackHoursperWeekHeating>
+            <SetpointTempCoolingSeason>77.0</SetpointTempCoolingSeason>
+            <HeatingSeason>
+              <BeginMonth dataSource='software'>1</BeginMonth>
+              <BeginDayOfMonth dataSource='software'>1</BeginDayOfMonth>
+              <EndMonth dataSource='software'>12</EndMonth>
+              <EndDayOfMonth dataSource='software'>31</EndDayOfMonth>
+            </HeatingSeason>
+            <CoolingSeason>
+              <BeginMonth dataSource='software'>1</BeginMonth>
+              <BeginDayOfMonth dataSource='software'>1</BeginDayOfMonth>
+              <EndMonth dataSource='software'>12</EndMonth>
+              <EndDayOfMonth dataSource='software'>31</EndDayOfMonth>
+            </CoolingSeason>
+            <extension>
+              <SetbackStartHourHeating dataSource='software'>23</SetbackStartHourHeating>
+            </extension>
+          </HVACControl>
+          <HVACDistribution>
+            <SystemIdentifier id='HVACAirDistribution1'/>
+            <DistributionSystemType>
+              <AirDistribution>
+                <AirDistributionType>regular velocity</AirDistributionType>
+                <DuctLeakageMeasurement>
+                  <DuctType>supply</DuctType>
+                  <DuctLeakage>
+                    <Units>CFM25</Units>
+                    <Value>0.0</Value>
+                    <TotalOrToOutside>to outside</TotalOrToOutside>
+                  </DuctLeakage>
+                </DuctLeakageMeasurement>
+                <DuctLeakageMeasurement>
+                  <DuctType>return</DuctType>
+                  <DuctLeakage>
+                    <Units>CFM25</Units>
+                    <Value>0.0</Value>
+                    <TotalOrToOutside>to outside</TotalOrToOutside>
+                  </DuctLeakage>
+                </DuctLeakageMeasurement>
+                <Ducts>
+                  <SystemIdentifier id='Ducts1'/>
+                  <DuctType>supply</DuctType>
+                  <DuctInsulationRValue>0.0</DuctInsulationRValue>
+                  <DuctBuriedInsulationLevel dataSource='software'>not buried</DuctBuriedInsulationLevel>
+                  <DuctEffectiveRValue dataSource='software'>1.7</DuctEffectiveRValue>
+                  <DuctLocation dataSource='software'>attic - vented</DuctLocation>
+                  <FractionDuctArea dataSource='software'>0.75</FractionDuctArea>
+                  <DuctSurfaceArea dataSource='software'>378.03917025</DuctSurfaceArea>
+                  <extension>
+                    <DuctSurfaceAreaMultiplier dataSource='software'>1.0</DuctSurfaceAreaMultiplier>
+                    <DuctFractionRectangular dataSource='software'>0.25</DuctFractionRectangular>
+                  </extension>
+                </Ducts>
+                <Ducts>
+                  <SystemIdentifier id='Ducts2'/>
+                  <DuctType>return</DuctType>
+                  <DuctInsulationRValue>0.0</DuctInsulationRValue>
+                  <DuctBuriedInsulationLevel dataSource='software'>not buried</DuctBuriedInsulationLevel>
+                  <DuctEffectiveRValue dataSource='software'>1.7</DuctEffectiveRValue>
+                  <DuctLocation dataSource='software'>attic - vented</DuctLocation>
+                  <FractionDuctArea dataSource='software'>0.75</FractionDuctArea>
+                  <DuctSurfaceArea dataSource='software'>140.0145075</DuctSurfaceArea>
+                  <extension>
+                    <DuctSurfaceAreaMultiplier dataSource='software'>1.0</DuctSurfaceAreaMultiplier>
+                    <DuctFractionRectangular dataSource='software'>1.0</DuctFractionRectangular>
+                  </extension>
+                </Ducts>
+                <Ducts>
+                  <SystemIdentifier id='Ducts1_secondary'/>
+                  <DuctType>supply</DuctType>
+                  <DuctInsulationRValue>0.0</DuctInsulationRValue>
+                  <DuctBuriedInsulationLevel dataSource='software'>not buried</DuctBuriedInsulationLevel>
+                  <DuctEffectiveRValue dataSource='software'>1.7</DuctEffectiveRValue>
+                  <DuctLocation dataSource='software'>conditioned space</DuctLocation>
+                  <FractionDuctArea dataSource='software'>0.25</FractionDuctArea>
+                  <DuctSurfaceArea dataSource='software'>126.01305675</DuctSurfaceArea>
+                  <extension>
+                    <DuctSurfaceAreaMultiplier dataSource='software'>1.0</DuctSurfaceAreaMultiplier>
+                    <DuctFractionRectangular dataSource='software'>0.25</DuctFractionRectangular>
+                  </extension>
+                </Ducts>
+                <Ducts>
+                  <SystemIdentifier id='Ducts2_secondary'/>
+                  <DuctType>return</DuctType>
+                  <DuctInsulationRValue>0.0</DuctInsulationRValue>
+                  <DuctBuriedInsulationLevel dataSource='software'>not buried</DuctBuriedInsulationLevel>
+                  <DuctEffectiveRValue dataSource='software'>1.7</DuctEffectiveRValue>
+                  <DuctLocation dataSource='software'>conditioned space</DuctLocation>
+                  <FractionDuctArea dataSource='software'>0.25</FractionDuctArea>
+                  <DuctSurfaceArea dataSource='software'>46.6715025</DuctSurfaceArea>
+                  <extension>
+                    <DuctSurfaceAreaMultiplier dataSource='software'>1.0</DuctSurfaceAreaMultiplier>
+                    <DuctFractionRectangular dataSource='software'>1.0</DuctFractionRectangular>
+                  </extension>
+                </Ducts>
+                <NumberofReturnRegisters dataSource='software'>2</NumberofReturnRegisters>
+                <extension>
+                  <ManualJInputs>
+                    <BlowerFanHeatBtuh dataSource='software'>0.0</BlowerFanHeatBtuh>
+                  </ManualJInputs>
+                </extension>
+              </AirDistribution>
+            </DistributionSystemType>
+            <ConditionedFloorAreaServed>1866.8600999999999</ConditionedFloorAreaServed>
+          </HVACDistribution>
+        </HVAC>
+        <MechanicalVentilation>
+          <VentilationFans>
+            <VentilationFan>
+              <SystemIdentifier id='VentilationFan1'/>
+              <Count dataSource='software'>1</Count>
+              <FanType>exhaust only</FanType>
+              <RatedFlowRate>158.92</RatedFlowRate>
+              <HoursInOperation>1.2</HoursInOperation>
+              <FanLocation>kitchen</FanLocation>
+              <UsedForLocalVentilation>true</UsedForLocalVentilation>
+              <FanPower>57.0</FanPower>
+              <extension>
+                <StartHour dataSource='software'>18</StartHour>
+              </extension>
+            </VentilationFan>
+            <VentilationFan>
+              <SystemIdentifier id='VentilationFan2'/>
+              <Count dataSource='software'>1</Count>
+              <FanType>exhaust only</FanType>
+              <RatedFlowRate>69.92</RatedFlowRate>
+              <HoursInOperation>1.2</HoursInOperation>
+              <FanLocation>bath</FanLocation>
+              <UsedForLocalVentilation>true</UsedForLocalVentilation>
+              <FanPower>25.08</FanPower>
+              <extension>
+                <StartHour dataSource='software'>7</StartHour>
+              </extension>
+            </VentilationFan>
+            <VentilationFan>
+              <SystemIdentifier id='VentilationFan3'/>
+              <Count dataSource='software'>1</Count>
+              <FanType>exhaust only</FanType>
+              <RatedFlowRate>69.92</RatedFlowRate>
+              <HoursInOperation>1.2</HoursInOperation>
+              <FanLocation>bath</FanLocation>
+              <UsedForLocalVentilation>true</UsedForLocalVentilation>
+              <FanPower>25.08</FanPower>
+              <extension>
+                <StartHour dataSource='software'>7</StartHour>
+              </extension>
+            </VentilationFan>
+          </VentilationFans>
+        </MechanicalVentilation>
+        <WaterHeating>
+          <WaterHeatingSystem>
+            <SystemIdentifier id='WaterHeatingSystem1'/>
+            <FuelType>natural gas</FuelType>
+            <WaterHeaterType>storage water heater</WaterHeaterType>
+            <Location>conditioned space</Location>
+            <IsSharedSystem dataSource='software'>false</IsSharedSystem>
+            <TankVolume>40.0</TankVolume>
+            <FractionDHWLoadServed>1.0</FractionDHWLoadServed>
+            <HeatingCapacity>40003.99</HeatingCapacity>
+            <EnergyFactor>0.5543</EnergyFactor>
+            <RecoveryEfficiency dataSource='software'>0.748</RecoveryEfficiency>
+            <HotWaterTemperature>131.0</HotWaterTemperature>
+            <extension>
+              <TankModelType dataSource='software'>mixed</TankModelType>
+            </extension>
+          </WaterHeatingSystem>
+          <HotWaterDistribution>
+            <SystemIdentifier id='HotWaterDistribution1'/>
+            <SystemType>
+              <Standard>
+                <PipingLength dataSource='software'>81.1</PipingLength>
+              </Standard>
+            </SystemType>
+            <PipeInsulation>
+              <PipeRValue>0.0</PipeRValue>
+            </PipeInsulation>
+          </HotWaterDistribution>
+          <WaterFixture>
+            <SystemIdentifier id='WaterFixture1'/>
+            <WaterFixtureType>shower head</WaterFixtureType>
+            <FlowRate>2.51</FlowRate>
+            <LowFlow dataSource='software'>false</LowFlow>
+          </WaterFixture>
+          <WaterFixture>
+            <SystemIdentifier id='WaterFixture2'/>
+            <WaterFixtureType>faucet</WaterFixtureType>
+            <FlowRate>2.19</FlowRate>
+            <LowFlow dataSource='software'>false</LowFlow>
+          </WaterFixture>
+          <extension>
+            <WaterFixturesUsageMultiplier>0.7829966998403738</WaterFixturesUsageMultiplier>
+            <WaterFixturesWeekdayScheduleFractions dataSource='software'>0.012, 0.006, 0.004, 0.005, 0.010, 0.034, 0.078, 0.086, 0.080, 0.067, 0.056, 0.047, 0.040, 0.035, 0.033, 0.031, 0.038, 0.051, 0.060, 0.060, 0.055, 0.048, 0.038, 0.026</WaterFixturesWeekdayScheduleFractions>
+            <WaterFixturesWeekendScheduleFractions dataSource='software'>0.012, 0.006, 0.004, 0.005, 0.010, 0.034, 0.078, 0.086, 0.080, 0.067, 0.056, 0.047, 0.040, 0.035, 0.033, 0.031, 0.038, 0.051, 0.060, 0.060, 0.055, 0.048, 0.038, 0.026</WaterFixturesWeekendScheduleFractions>
+            <WaterFixturesMonthlyScheduleMultipliers dataSource='software'>1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0</WaterFixturesMonthlyScheduleMultipliers>
+          </extension>
+        </WaterHeating>
+        <Photovoltaics>
+          <PVSystem>
+            <SystemIdentifier id='PVSystem0'/>
+            <IsSharedSystem dataSource='software'>false</IsSharedSystem>
+            <Location>roof</Location>
+            <ModuleType>standard</ModuleType>
+            <Tracking>fixed</Tracking>
+            <ArrayOrientation dataSource='software'>east</ArrayOrientation>
+            <ArrayAzimuth>75</ArrayAzimuth>
+            <ArrayTilt>20.0</ArrayTilt>
+            <MaxPowerOutput>3068.2</MaxPowerOutput>
+            <SystemLossesFraction>0.04</SystemLossesFraction>
+            <AttachedToInverter idref='Inverter0'/>
+          </PVSystem>
+          <PVSystem>
+            <SystemIdentifier id='PVSystem1'/>
+            <IsSharedSystem dataSource='software'>false</IsSharedSystem>
+            <Location>roof</Location>
+            <ModuleType>standard</ModuleType>
+            <Tracking>fixed</Tracking>
+            <ArrayOrientation dataSource='software'>east</ArrayOrientation>
+            <ArrayAzimuth>105</ArrayAzimuth>
+            <ArrayTilt>20.0</ArrayTilt>
+            <MaxPowerOutput>6138.7</MaxPowerOutput>
+            <SystemLossesFraction>0.04</SystemLossesFraction>
+            <AttachedToInverter idref='Inverter1'/>
+          </PVSystem>
+          <Inverter>
+            <SystemIdentifier id='Inverter0'/>
+            <InverterEfficiency>0.97</InverterEfficiency>
+          </Inverter>
+          <Inverter>
+            <SystemIdentifier id='Inverter1'/>
+            <InverterEfficiency>0.97</InverterEfficiency>
+          </Inverter>
+        </Photovoltaics>
+      </Systems>
+      <Appliances>
+        <ClothesWasher>
+          <SystemIdentifier id='ClothesWasher1'/>
+          <IsSharedAppliance dataSource='software'>false</IsSharedAppliance>
+          <Location>conditioned space</Location>
+          <IntegratedModifiedEnergyFactor>0.9</IntegratedModifiedEnergyFactor>
+          <RatedAnnualkWh>735.353903270014</RatedAnnualkWh>
+          <LabelElectricRate>0.3</LabelElectricRate>
+          <LabelGasRate>1.09</LabelGasRate>
+          <LabelAnnualGasCost>60.0</LabelAnnualGasCost>
+          <LabelUsage>4.497740639914623</LabelUsage>
+          <Capacity>3.0</Capacity>
+          <extension>
+            <UsageMultiplier>1.3351498637602182</UsageMultiplier>
+            <WeekdayScheduleFractions dataSource='software'>0.009, 0.007, 0.004, 0.004, 0.007, 0.011, 0.022, 0.049, 0.073, 0.086, 0.084, 0.075, 0.067, 0.060, 0.049, 0.051, 0.050, 0.049, 0.049, 0.049, 0.049, 0.047, 0.032, 0.017</WeekdayScheduleFractions>
+            <WeekendScheduleFractions dataSource='software'>0.009, 0.007, 0.004, 0.004, 0.007, 0.011, 0.022, 0.049, 0.073, 0.086, 0.084, 0.075, 0.067, 0.060, 0.049, 0.051, 0.050, 0.049, 0.049, 0.049, 0.049, 0.047, 0.032, 0.017</WeekendScheduleFractions>
+            <MonthlyScheduleMultipliers dataSource='software'>1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0</MonthlyScheduleMultipliers>
+          </extension>
+        </ClothesWasher>
+        <ClothesDryer>
+          <SystemIdentifier id='ClothesDryer1'/>
+          <IsSharedAppliance dataSource='software'>false</IsSharedAppliance>
+          <Location>conditioned space</Location>
+          <FuelType>electricity</FuelType>
+          <DryingMethod dataSource='software'>conventional</DryingMethod>
+          <CombinedEnergyFactor>2.1042586477122462</CombinedEnergyFactor>
+          <Vented>true</Vented>
+          <VentedFlowRate>161.04</VentedFlowRate>
+          <extension>
+            <UsageMultiplier>1.3351498637602184</UsageMultiplier>
+            <WeekdayScheduleFractions dataSource='software'>0.010, 0.006, 0.004, 0.002, 0.004, 0.006, 0.016, 0.032, 0.048, 0.068, 0.078, 0.081, 0.074, 0.067, 0.058, 0.061, 0.055, 0.054, 0.051, 0.051, 0.052, 0.054, 0.044, 0.024</WeekdayScheduleFractions>
+            <WeekendScheduleFractions dataSource='software'>0.010, 0.006, 0.004, 0.002, 0.004, 0.006, 0.016, 0.032, 0.048, 0.068, 0.078, 0.081, 0.074, 0.067, 0.058, 0.061, 0.055, 0.054, 0.051, 0.051, 0.052, 0.054, 0.044, 0.024</WeekendScheduleFractions>
+            <MonthlyScheduleMultipliers dataSource='software'>1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0</MonthlyScheduleMultipliers>
+          </extension>
+        </ClothesDryer>
+        <Dishwasher>
+          <SystemIdentifier id='Dishwasher1'/>
+          <IsSharedAppliance dataSource='software'>false</IsSharedAppliance>
+          <Location>conditioned space</Location>
+          <RatedAnnualkWh>268.8416553427587</RatedAnnualkWh>
+          <PlaceSettingCapacity>12</PlaceSettingCapacity>
+          <LabelElectricRate>0.12</LabelElectricRate>
+          <LabelGasRate>1.09</LabelGasRate>
+          <LabelAnnualGasCost>22.23</LabelAnnualGasCost>
+          <LabelUsage>2.8201023843056086</LabelUsage>
+          <extension>
+            <UsageMultiplier>1.4312796208530811</UsageMultiplier>
+            <WeekdayScheduleFractions dataSource='software'>0.015, 0.007, 0.005, 0.003, 0.003, 0.010, 0.020, 0.031, 0.058, 0.065, 0.056, 0.048, 0.042, 0.046, 0.036, 0.038, 0.038, 0.049, 0.087, 0.111, 0.090, 0.067, 0.044, 0.031</WeekdayScheduleFractions>
+            <WeekendScheduleFractions dataSource='software'>0.015, 0.007, 0.005, 0.003, 0.003, 0.010, 0.020, 0.031, 0.058, 0.065, 0.056, 0.048, 0.042, 0.046, 0.036, 0.038, 0.038, 0.049, 0.087, 0.111, 0.090, 0.067, 0.044, 0.031</WeekendScheduleFractions>
+            <MonthlyScheduleMultipliers dataSource='software'>1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0</MonthlyScheduleMultipliers>
+          </extension>
+        </Dishwasher>
+        <Refrigerator>
+          <SystemIdentifier id='Refrigerator1'/>
+          <Location>conditioned space</Location>
+          <RatedAnnualkWh>1278.0</RatedAnnualkWh>
+          <PrimaryIndicator dataSource='software'>true</PrimaryIndicator>
+          <extension>
+            <UsageMultiplier dataSource='software'>1.0</UsageMultiplier>
+            <ConstantScheduleCoefficients dataSource='software'>-0.487, -0.340, -0.370, -0.361, -0.515, -0.684, -0.471, -0.159, -0.079, -0.417, -0.411, -0.386, -0.240, -0.314, -0.160, -0.121, -0.469, -0.412, -0.091, 0.077, -0.118, -0.247, -0.445, -0.544</ConstantScheduleCoefficients>
+            <TemperatureScheduleCoefficients dataSource='software'>0.019, 0.016, 0.017, 0.016, 0.018, 0.021, 0.019, 0.015, 0.015, 0.019, 0.018, 0.018, 0.016, 0.017, 0.015, 0.015, 0.020, 0.020, 0.017, 0.014, 0.016, 0.017, 0.019, 0.020</TemperatureScheduleCoefficients>
+          </extension>
+        </Refrigerator>
+        <CookingRange>
+          <SystemIdentifier id='CookingRange1'/>
+          <Location>conditioned space</Location>
+          <FuelType>electricity</FuelType>
+          <IsInduction>false</IsInduction>
+          <extension>
+            <UsageMultiplier>2.2139498432601883</UsageMultiplier>
+            <WeekdayScheduleFractions dataSource='software'>0.008, 0.008, 0.008, 0.008, 0.008, 0.015, 0.023, 0.039, 0.046, 0.046, 0.046, 0.054, 0.062, 0.046, 0.039, 0.054, 0.076, 0.134, 0.114, 0.058, 0.039, 0.031, 0.023, 0.015</WeekdayScheduleFractions>
+            <WeekendScheduleFractions dataSource='software'>0.008, 0.008, 0.008, 0.008, 0.008, 0.015, 0.023, 0.039, 0.046, 0.046, 0.046, 0.054, 0.062, 0.046, 0.039, 0.054, 0.076, 0.134, 0.114, 0.058, 0.039, 0.031, 0.023, 0.015</WeekendScheduleFractions>
+            <MonthlyScheduleMultipliers dataSource='software'>1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0</MonthlyScheduleMultipliers>
+          </extension>
+        </CookingRange>
+        <Oven>
+          <SystemIdentifier id='Oven1'/>
+          <IsConvection>false</IsConvection>
+        </Oven>
+      </Appliances>
+      <Lighting>
+        <LightingGroup>
+          <SystemIdentifier id='LightingGroup1'/>
+          <Location>interior</Location>
+          <Load>
+            <Units>kWh/year</Units>
+            <Value>1241.0</Value>
+          </Load>
+        </LightingGroup>
+        <LightingGroup>
+          <SystemIdentifier id='LightingGroup2'/>
+          <Location>exterior</Location>
+          <Load>
+            <Units>kWh/year</Units>
+            <Value>292.0</Value>
+          </Load>
+        </LightingGroup>
+        <extension>
+          <InteriorUsageMultiplier dataSource='software'>1.0</InteriorUsageMultiplier>
+          <GarageUsageMultiplier dataSource='software'>1.0</GarageUsageMultiplier>
+          <ExteriorUsageMultiplier dataSource='software'>1.0</ExteriorUsageMultiplier>
+          <InteriorWeekdayScheduleFractions dataSource='software'>0.012, 0.010, 0.010, 0.010, 0.011, 0.018, 0.030, 0.038, 0.041, 0.041, 0.039, 0.037, 0.036, 0.035, 0.037, 0.041, 0.050, 0.065, 0.086, 0.106, 0.110, 0.079, 0.040, 0.018</InteriorWeekdayScheduleFractions>
+          <InteriorWeekendScheduleFractions dataSource='software'>0.012, 0.010, 0.010, 0.010, 0.011, 0.018, 0.030, 0.038, 0.041, 0.041, 0.039, 0.037, 0.036, 0.035, 0.037, 0.041, 0.050, 0.065, 0.086, 0.106, 0.110, 0.079, 0.040, 0.018</InteriorWeekendScheduleFractions>
+          <InteriorMonthlyScheduleMultipliers dataSource='software'>1.19, 1.11, 1.02, 0.93, 0.84, 0.80, 0.82, 0.88, 0.98, 1.07, 1.16, 1.20</InteriorMonthlyScheduleMultipliers>
+          <ExteriorWeekdayScheduleFractions dataSource='software'>0.040, 0.037, 0.037, 0.035, 0.035, 0.039, 0.044, 0.041, 0.031, 0.025, 0.024, 0.024, 0.025, 0.028, 0.030, 0.035, 0.044, 0.056, 0.064, 0.068, 0.070, 0.065, 0.056, 0.047</ExteriorWeekdayScheduleFractions>
+          <ExteriorWeekendScheduleFractions dataSource='software'>0.040, 0.037, 0.037, 0.035, 0.035, 0.039, 0.044, 0.041, 0.031, 0.025, 0.024, 0.024, 0.025, 0.028, 0.030, 0.035, 0.044, 0.056, 0.064, 0.068, 0.070, 0.065, 0.056, 0.047</ExteriorWeekendScheduleFractions>
+          <ExteriorMonthlyScheduleMultipliers dataSource='software'>1.19, 1.11, 1.02, 0.93, 0.84, 0.80, 0.82, 0.88, 0.98, 1.07, 1.16, 1.20</ExteriorMonthlyScheduleMultipliers>
+        </extension>
+      </Lighting>
+      <MiscLoads>
+        <PlugLoad>
+          <SystemIdentifier id='PlugLoad1'/>
+          <PlugLoadType>other</PlugLoadType>
+          <Load>
+            <Units>kWh/year</Units>
+            <Value>3212.0000000000005</Value>
+          </Load>
+          <extension>
+            <FracSensible dataSource='software'>0.855</FracSensible>
+            <FracLatent dataSource='software'>0.04500000000000001</FracLatent>
+            <UsageMultiplier dataSource='software'>1.0</UsageMultiplier>
+            <WeekdayScheduleFractions dataSource='software'>0.036, 0.036, 0.036, 0.036, 0.036, 0.036, 0.038, 0.041, 0.042, 0.042, 0.042, 0.042, 0.042, 0.042, 0.042, 0.044, 0.047, 0.050, 0.051, 0.050, 0.048, 0.044, 0.040, 0.037</WeekdayScheduleFractions>
+            <WeekendScheduleFractions dataSource='software'>0.036, 0.036, 0.036, 0.036, 0.036, 0.036, 0.038, 0.041, 0.042, 0.042, 0.042, 0.042, 0.042, 0.042, 0.042, 0.044, 0.047, 0.050, 0.051, 0.050, 0.048, 0.044, 0.040, 0.037</WeekendScheduleFractions>
+            <MonthlyScheduleMultipliers dataSource='software'>1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0</MonthlyScheduleMultipliers>
+          </extension>
+        </PlugLoad>
+      </MiscLoads>
+    </BuildingDetails>
+  </Building>
+</HPXML>
